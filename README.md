@@ -5,7 +5,7 @@ Scripts em Python para automatizar a abertura e fechamento de chamados em massa 
 ## 🎯 Objetivo
 Automatizar tarefas repetitivas de Service Desk, permitindo que o analista processe centenas de chamados a partir de uma planilha Excel, reduzindo o tempo operacional e erros humanos.
 
-## ✨ Funcionalidades
+## ✨ Preparação
 
 * **Abertura em Massa:** Lê uma planilha Excel e preenche formulários no Portal de Serviços.
 * **Fechamento Inteligente:** Localiza incidentes existentes, aplica templates de encerramento baseados no nome do analista e valida o status.
@@ -23,6 +23,38 @@ Automatizar tarefas repetitivas de Service Desk, permitindo que o analista proce
 ## 🚀 Como Usar
 
 ### 1. Preparação
-Crie um atalho para o Edge com os seguintes parâmetros para habilitar a porta de depuração:
-```bash
+Crie um atalho para o Edge na sua Área de Trabalho. 
+Clique com botão direito > Propriedades e, no campo "Destino", adicione os parâmetros ao final para habilitar a porta de depuração:
+
 "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --remote-debugging-port=9222 --user-data-dir="C:\EdgeDebugData"
+
+### 2. Instalação das Dependências
+​Abra o terminal na pasta do projeto e instale as bibliotecas necessárias:
+
+pip install pandas selenium openpyxl xlsxwriter requests
+
+### 3. Configuração
+Edite as variáveis globais no início dos scripts main_open.py e main_close.py com a URL da sua instância ServiceNow e o ID do item de catálogo.
+
+### 4. Execução
+1. Feche todas as janelas do Edge.
+2. Abra o Edge pelo atalho especial que você criou (passo 1).
+3. Faça login no ServiceNow manualmente.
+4. Execute o script desejado via terminal:
+ 
+   Para abrir chamados:   
+   python main_open.py
+
+   Para fechar chamados:
+   python main_close.py
+ 
+ 
+ ### ⚠️ Nota
+
+Este projeto foi desenvolvido para fins de produtividade pessoal e educacional. Certifique-se de estar em conformidade com as políticas de segurança da informação da sua empresa antes de utilizar automações. As URLs e usuários neste repositório foram anonimizados.
+
+Desenvolvido por Ivson Buratto  
+
+
+   
+   
