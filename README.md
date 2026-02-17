@@ -42,14 +42,14 @@ Edite as variáveis globais no início dos scripts main_open.py e main_close.py 
 3. Faça login no ServiceNow manualmente.
 4. Execute o script desejado via terminal:
  
-   Para abrir chamados:   
+   ### Para abrir chamados:   
    python main_open.py
 
-   Para fechar chamados:
+   ### Para fechar chamados:
    python main_close.py
  
  
- ### ⚠️ Nota
+ ## ⚠️ Nota
 
 Este projeto foi desenvolvido para fins de produtividade pessoal e educacional. Certifique-se de estar em conformidade com as políticas de segurança da informação da sua empresa antes de utilizar automações. As URLs e usuários neste repositório foram anonimizados.
 
@@ -58,3 +58,4 @@ Desenvolvido por Ivson Buratto
 
    
    
+
